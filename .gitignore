@@ -1,0 +1,12 @@
+# Everything made from the game's files (converted code, shaders, icon, apk, logs, test data) stays out of the repository.
+build/
+*.exe
+*.dll
+*.DAT
+*.apk
+*.so
+*.o
+*.profraw
+*.profdata
+# Private to this PC (the phone's address)
+env.local.sh

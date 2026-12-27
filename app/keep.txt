@@ -1,0 +1,19 @@
+# Unused parts of the libraries are removed; names stay as they are, so error reports are readable.
+-dontobfuscate
+# Only remove, never rewrite: with rewriting on, the connection code lost a class it needs
+-dontoptimize
+-keep class dev.recomp.lar.** { *; }
+# Protobuf finds the fields and accessors of the messages that are used by name
+-keepclassmembers class * extends com.google.protobuf.GeneratedMessage { *; }
+-keepclassmembers class * extends com.google.protobuf.GeneratedMessage$Builder { *; }
+-keepclassmembers class * extends com.google.protobuf.AbstractMessage { *; }
+-keepclassmembers enum * { *; }
+# Looked up by name, or called from native code
+-keep class com.github.luben.zstd.** { *; }
+-keep class org.bouncycastle.jce.provider.BouncyCastleProvider { *; }
+-keepclassmembers class * extends in.dragonbra.javasteam.steam.handlers.steamunifiedmessages.UnifiedService { *; }
+-keepclassmembers class * extends in.dragonbra.javasteam.steam.steamclient.callbackmgr.CallbackMsg { *; }
+-keepclassmembers class * implements in.dragonbra.javasteam.base.ISteamSerializable { *; }
+-keepclassmembers class kotlinx.coroutines.** { volatile <fields>; }
+-keepclassmembers class io.ktor.** { volatile <fields>; }
+-dontwarn **

@@ -1,0 +1,4 @@
+# Scripts must keep Unix line endings to run
+* text=auto eol=lf
+*.png binary
+*.jpg binary
