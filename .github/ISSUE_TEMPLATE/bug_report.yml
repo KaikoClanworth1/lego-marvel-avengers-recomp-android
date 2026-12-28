@@ -1,0 +1,74 @@
+name: Problem report
+description: "Something in the LEGO Marvel's Avengers port is wrong: a crash, a picture or sound fault, a control that does not work."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This page is only for **LEGO Marvel's Avengers** on Android.
+        Reports here are public. Never attach game files, and leave out your Steam name and e-mail address.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is the problem with?
+      options:
+        - Crash or freeze
+        - Picture
+        - Sound
+        - Touch controls
+        - Controller
+        - Speed or heat
+        - Saves
+        - Achievements
+        - Download or install
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? What were you doing just before?
+      description: The level or place, the characters you played, and which DLC is on help a lot.
+    validations:
+      required: true
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Filled in when you come here from the app.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Your phone or tablet
+      placeholder: "Galaxy Z Fold7, Android 16"
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Preset, resolution, and custom graphics driver if you use one
+      placeholder: "Balanced, 720p, the phone's own driver"
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures or a video
+      description: "Optional: drag them in here."
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Before you send
+      options:
+        - label: I own the game on Steam, and I attached no game files.
+          required: true

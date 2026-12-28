@@ -14,10 +14,10 @@
 </p>
 
 > [!IMPORTANT]
-> **There is no game in this repository.** You need your **own copy** of *LEGO Marvel's Avengers* on **Steam**. The game's code is translated on your own PC from that copy, and the app downloads the game's data from Steam with your own account.
+> **There is no game in this repository.** You need your **own copy** of *LEGO Marvel's Avengers* on **Steam**. The app checks that you own it and downloads the game from Steam with your account.
 
-> [!NOTE]
-> This is a work in progress, tested on one phone so far (Galaxy Z Fold7, Adreno 830). There is no ready-made download: the app contains code translated from your copy of the game, so it is built by you, for your own phone.
+> [!TIP]
+> **[Get Kaiko's Ports](https://github.com/KaikoClanworth1/kaikos-ports/releases/latest)**, the app that installs and runs this port. It is a work in progress, tested on one phone so far (Galaxy Z Fold7, Adreno 830).
 
 ---
 
@@ -42,6 +42,23 @@ The game pictures are of this port running on the phone.
 
 ---
 
+## Install in 3 steps
+
+1. **[Get Kaiko's Ports](https://github.com/KaikoClanworth1/kaikos-ports/releases/latest)**, the free Android app for all of these ports, and install the `.apk`.
+2. **Sign in with Steam** in the app. Name and password with Steam Guard, or a QR code. The password goes only to Steam and is never kept.
+3. **Open LEGO Marvel's Avengers and press Install.** The app fetches the game from Steam with your account, and the port from this page's [releases](../../releases). Then press **Play**.
+
+> [!NOTE]
+> You don't have to download anything from this page by hand. The `.kpp` file in the releases is the port in locked form: it opens only with the program file of your own copy of the game, which the app gets from Steam.
+
+**You need**
+
+- **LEGO Marvel's Avengers** in your Steam library. The app asks Steam, and installs nothing you don't own. [View it on Steam](https://store.steampowered.com/app/405310)
+- A 64-bit Android phone or tablet with Android 11 or newer and Vulkan 1.1.
+- About 9 GB of free space, more with DLC.
+
+---
+
 ## What it does
 
 - ✅ **Native code**: the game's x64 program is translated to C++ and compiled for ARM64. No emulator, no translation layer.
@@ -57,9 +74,9 @@ The game pictures are of this port running on the phone.
 - ✅ **Touch controls**: the full pad on screen.
 - 🧪 **Controllers**: up to four, with rumble; the on-screen controls hide when one is connected. Not yet tried with a real controller.
 - ✅ **Performance display**: frame rate, CPU and GPU use, draw calls and memory.
-- 🧪 **Exchangeable graphics drivers**: the loader works on the test phone; a driver such as Turnip has not been tried yet.
+- 🧪 **Custom graphics drivers**, chosen in the app for all games or only for this one. A Qualcomm driver starts the game on the test phone.
 
-**Still rough.** Things marked 🧪 need more testing. Also open: translating the game on the phone itself (today that step runs on a PC), sending real achievements to Steam, and playing a DLC level from start to finish. [HOW-IT-WORKS.md](HOW-IT-WORKS.md) lists what is not done yet.
+**Still rough.** Things marked 🧪 need more testing. Also open: translating the game on the phone itself (today that step runs on a PC), and playing a DLC level from start to finish. [HOW-IT-WORKS.md](HOW-IT-WORKS.md) lists what is not done yet.
 
 ---
 
@@ -143,6 +160,21 @@ each other), `cost.py` (what each group of draws costs the GPU).
 
 ---
 
+## Something wrong?
+
+In the app, open **LEGO Marvel's Avengers → Report a problem**. Or use the [problem form](../../issues/new/choose) here. Reports on this page are only about LEGO Marvel's Avengers, so nothing gets mixed up with the other ports.
+
+Please say which phone you have and what you did just before. Never attach game files.
+
+---
+
+## Support the project
+
+The port is free and stays free, and supporting it unlocks nothing extra. If you'd like to help anyway:
+[Patreon](https://www.patreon.com/c/KaikoClanworth) · [Ko-fi](https://ko-fi.com/kaikoclanworth) · [PayPal](https://www.paypal.com/donate/?hosted_button_id=MS4C2WC38N3W2)
+
+---
+
 ## Credits
 
 - **[KaikoClanworth](https://github.com/KaikoClanworth1)**: project lead, direction, design and testing.
@@ -156,6 +188,6 @@ each other), `cost.py` (what each group of draws costs the GPU).
 
 This is an unofficial fan project, not affiliated with or endorsed by The LEGO Group, Marvel, TT Games, Warner Bros. or Valve. *LEGO Marvel's Avengers*, its logo and all related names, characters and trademarks belong to their owners.
 
-No game data or game code is in this repository, original or translated. The logo and pictures above identify the game and show the port running. What they show belongs to the game's owners and is not licensed here.
+No game data or game code is in this repository, original or translated. The file in the [releases](../../releases) contains the game's program code, translated for Android and encrypted; it doesn't open or run without your own copy of the game. The logo and pictures above identify the game and show the port running. What they show belongs to the game's owners and is not licensed here.
 
 The parts the port is built on keep their own licences: see `third_party/libadrenotools/LICENSE` and `render/sgsr1-LICENSE.txt`.
